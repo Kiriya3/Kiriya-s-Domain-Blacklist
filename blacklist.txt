@@ -1,1 +1,6 @@
-
+claritybt.freshmarketer.com
+fwtracks.freshmarketer.com
+realtime.luckyorange.com
+browser.sentry-cdn.com
+api.bugsnag.com
+app.bugsnag.com
